@@ -16,7 +16,7 @@ return {
                 styles = {
                     bold = true,
                     italic = false,
-                    transparency = true,
+                    transparency = false,
                 },
                 highlight_groups = {
                     ColorColumn = { bg = "#1C1C21" },
@@ -68,7 +68,7 @@ return {
                     Pmenu = { bg = "" }, -- Completion menu background
                 },
                 dim_inactive = false,
-                transparent_mode = true,
+                transparent_mode = false,
             })
         end,
     },
@@ -197,7 +197,7 @@ return {
         name = "folkeTokyonight",
         -- priority = 1000,
         config = function()
-            local transparent = true
+            local transparent = false
             local bg = "#011628"
             local bg_dark = "#011423"
             local bg_highlight = "#143652"
