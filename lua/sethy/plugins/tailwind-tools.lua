@@ -8,6 +8,8 @@ return {
             local nvchadcolorizer = require("colorizer")
             local tailwindcolorizer = require("tailwindcss-colorizer-cmp")
 
+            local colorizer_fts = { "html", "css", "javascript", "typescript", "jsx", "tsx", "vue", "svelte" }
+
             nvchadcolorizer.setup({
                 user_default_options = {
                     tailwind = true,
@@ -19,7 +21,8 @@ return {
                 color_square_width = 2,
             })
 
-            vim.api.nvim_create_autocmd({ "BufReadPost", "BufNewFile" }, {
+            vim.api.nvim_create_autocmd("FileType", {
+                pattern = colorizer_fts,
                 callback = function()
                     vim.cmd("ColorizerAttachToBuffer")
                 end,

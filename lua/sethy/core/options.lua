@@ -51,7 +51,7 @@ vim.opt.splitright = true --split vertical window to the right
 vim.opt.splitbelow = true --split horizontal window to the bottom
 
 vim.opt.isfname:append("@-@")
-vim.opt.updatetime = 50
+vim.opt.updatetime = 200
 -- vim.opt.colorcolumn = "80" adds colorcolumn
 
 -- clipboard

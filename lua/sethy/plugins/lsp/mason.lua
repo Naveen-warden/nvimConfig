@@ -36,14 +36,13 @@ return {
             -- servers for mason to install
             ensure_installed = {
                 "lua_ls",
-                "ts_ls", -- currently using a ts plugin
+                "vtsls", -- TS/JS (fast + good defaults)
                 "html",
                 "cssls",
                 "tailwindcss",
                 "gopls",
                 "angularls",
                 "emmet_ls",
-                "emmet_language_server",
                 -- "eslint",
                 "marksman",
             },
@@ -51,13 +50,15 @@ return {
 
         mason_tool_installer.setup({
             ensure_installed = {
+                "prettierd", -- faster prettier daemon
                 "prettier", -- prettier formatter
+                "biome", -- fast JS/TS linter (used by nvim-lint)
                 "stylua",   -- lua formatter
                 "isort",    -- python formatter
                 "pylint",
                 "clangd",
                 "denols",
-                -- { 'eslint_d', version = '13.1.2' },
+                "eslint_d",
             },
 
             -- NOTE: mason BREAKING Change! Removed setup_handlers

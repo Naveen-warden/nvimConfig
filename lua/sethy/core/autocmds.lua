@@ -2,11 +2,10 @@
 vim.api.nvim_create_autocmd("BufReadPost", {
 	pattern = "*",
 	callback = function()
-		vim.opt.wrap = true
-		vim.opt.linebreak = true
-		vim.opt.breakindent = true
-		vim.opt.breakindentopt = "shift:2"
+		vim.opt_local.wrap = true
+		vim.opt_local.linebreak = true
+		vim.opt_local.breakindent = true
+		vim.opt_local.breakindentopt = "shift:2"
 		-- vim.opt.showbreak = '↪ '
-		print("Wrap: ON")
 	end,
 })
